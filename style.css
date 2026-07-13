@@ -1,0 +1,55 @@
+body {
+    background-color: #708eac;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+#tablero {
+    display: grid;
+    grid-template-columns: repeat(4,100px);
+    gap: 10px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.carta {
+    width: 100px;
+    height: 100px;
+    background-color: #34495e;
+    color: transparent;
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border-radius: 8px;
+    user-select: none;
+ }
+
+.volteada {
+    background-color: #ecf0f1;
+    color: black;
+}
+
+#pantalla-victoria {
+    margin-top: px;
+    background-color:#27ae60;
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    background-color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #ecf0f1;
+}
